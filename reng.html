@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="icon.png" type="image/x-icon"/>
+  <title>Reng Online Shop</title>
+  <link rel="stylesheet" href="reng.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- BACKGROUND GRID -->
+  <div class="bg-grid"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Reng Online Shop<span class="dot"></span></div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Product</a></li>
+      <li><a href="#projects" class="nav-link">Social</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-tag">// Seller Since 2024</div>
+      <h1 class="hero-title">
+        <span class="line">Hello, I'm</span>
+        <span class="line name-glow">RENG</span>
+      </h1>
+      <p class="hero-subtitle typed-text" id="typedText"></p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-secondary">Hire Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">12+</span><span class="stat-label">Games</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Years Exp</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Selling</span></div>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap">
+      <div class="image-ring ring1"></div>
+      <div class="image-ring ring2"></div>
+      <div class="image-ring ring3"></div>
+      <div class="profile-frame">
+        <!-- REPLACE src WITH YOUR IMAGE PATH e.g. src="your-photo.jpg" -->
+        <img src="reng.jpg" alt="Reng Profile" class="profile-img" id="profileImg"/>
+        <div class="image-overlay"></div>
+      </div>
+      <div class="hex-badge">Seller</div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="section about-section" id="about">
+    <div class="section-header">
+      <span class="section-tag">01 //</span>
+      <h2 class="section-title">About <span class="neon">Me</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="about-lead">I'm a Online Seller for Game Credits, Fast Top up, Secured Payment, Reliable Service and  digital experiences.</p>
+        <p class="about-body">From concept to deployment, I build solutions that are not only functional but visually stunning. I love pushing the limits of what's possible on the web.</p>
+        <div class="about-info">
+          <div class="info-item"><span class="info-label">Name</span><span class="info-val">Renier</span></div>
+          <div class="info-item"><span class="info-label">Role</span><span class="info-val">Online Seller</span></div>
+          <div class="info-item"><span class="info-label">Location</span><span class="info-val">Philippines</span></div>
+          <div class="info-item"><span class="info-label">Status</span><span class="info-val available">Available for Work</span></div>
+        </div>
+        <a href="https://www.facebook.com/rnrjmna" class="btn-primary">SHOP NOW</a>
+      </div>
+      <div class="about-visual reveal">
+        <div class="glitch-box">
+          <div class="glitch-line"></div>
+          <div class="glitch-line"></div>
+          <div class="glitch-line"></div>
+          <div class="code-block">
+            <p><span class="c-green">Reng</span> <span class="c-white">Ros</span> = {</p>
+            <p>&nbsp;&nbsp;<span class="c-key">Game Credits</span>: [<span class="c-str">"Mlbb"</span>, <span class="c-str">"Roblox"</span>, <span class="c-str">"Crossfire etc."</span>],</p>
+            <p>&nbsp;&nbsp;<span class="c-key">Passion</span>: <span class="c-str">"Online Selling, Edits, invest"</span>,</p>
+            <p>&nbsp;&nbsp;<span class="c-key">DTI</span>: <span class="c-num">REGISTERED</span>,</p>
+            <p>&nbsp;&nbsp;<span class="c-key">Hire</span>: <span class="c-num">true</span></p>
+            <p>};</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCT SECTION ===== -->
+  <section class="section skills-section" id="skills">
+    <div class="section-header">
+      <span class="section-tag">02 //</span>
+      <h2 class="section-title">My <span class="neon">Product</span></h2>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+             <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+               </svg>
+
+            <path d="M4 4h16v16H4z"/><path d="M9 9l3 3-3 3m4 0h3"/>
+          </svg>
+        </div>
+        <h3>MLBB & MCGG</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+        <span class="skill-pct">85%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+             <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+               </svg>
+            <circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M2 12h4M18 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+          </svg>
+        </div>
+        <h3>ROBLOX</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+
+            <polygon points="12 2 19 21 12 17 5 21 12 2"/>
+          </svg>
+        </div>
+        <h3>CF [ PC & MOBILE ]</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div>
+        <span class="skill-pct">95%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+             </svg>
+
+            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+          </svg>
+        </div>
+        <h3>CODM</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+        <span class="skill-pct">80%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>VALORANT</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>GENSHIN IMPACT</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="76%"></div></div>
+        <span class="skill-pct">76%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+           <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+             </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>BLOODSTRIKE</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="72%"></div></div>
+        <span class="skill-pct">72%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>HONOR OF KINGS</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="50%"></div></div>
+        <span class="skill-pct">50%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+           <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+             </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>LOL [ Pc & Mobile ]</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+              </svg>
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/>
+          </svg>
+        </div>
+        <h3>LOAD</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+        <span class="skill-pct">70%</span>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon-box">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+           <path stroke-linecap="round" stroke-linejoin="round" d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z" />
+             </svg>
+
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/>
+          </svg>
+        </div>
+        <h3>STEAM WALLET CODE</h3>
+        <div class="skill-bar"><div class="skill-fill" data-width="60%"></div></div>
+        <span class="skill-pct">60%</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section class="section projects-section" id="projects">
+    <div class="section-header">
+      <span class="section-tag">03 //</span>
+      <h2 class="section-title">My <span class="neon">Social Media</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-num">01</div>
+        <div class="project-img-wrap">
+          <img src="reng.jpg" alt="Project 1" class="project-img"/>
+          <div class="project-overlay">
+            <a href="https://www.facebook.com/rnrjmna" class="btn-sm">FACEBOOK</a>
+            <a href="https://www.facebook.com/rnrjmna" class="btn-sm outline">CLICK</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">HTML / CSS / JS</span>
+          <h3>FACEBOOK </h3>
+          <p>Facebook is a global social networking platform that enables users to connect, share content, and communicate with friends, family, and communities online.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">02</div>
+        <div class="project-img-wrap">
+          <img src="reng1.jpg" alt="Project 2" class="project-img"/>
+          <div class="project-overlay">
+            <a href="https://www.instagram.com/renierjimenea?igsh=MXA3eW5iam9iMnIyMQ==" class="btn-sm">INSTAGRAM</a>
+            <a href="https://www.instagram.com/renierjimenea?igsh=MXA3eW5iam9iMnIyMQ==" class="btn-sm outline">CLICK</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">React / Node.js</span>
+          <h3>INSTAGRAM</h3>
+          <p>An Instagram description, or bio, is a 150-character snapshot that tells visitors who you are, what you do, and why they should follow you.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">03</div>
+        <div class="project-img-wrap">
+          <img src="reng2.jpg" alt="Project 3" class="project-img"/>
+          <div class="project-overlay">
+            <a href="https://www.tiktok.com/@rengalwayscry?_r=1&_t=ZS-961jApFJdhK" class="btn-sm">TIKTOK</a>
+            <a href="https://www.tiktok.com/@rengalwayscry?_r=1&_t=ZS-961jApFJdhK" class="btn-sm outline">Click</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">JavaScript / API</span>
+          <h3>TIKTOK</h3>
+          <p>TikTok is a social media platform for creating, sharing, and discovering short-form videos, designed to inspire creativity and entertainment.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <span class="section-tag">04 //</span>
+      <h2 class="section-title">Contact <span class="neon">Me</span></h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <p class="contact-lead">Have a project in mind? Let's build something amazing together. Dont Fillup just click the icon on my social media</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div><span class="c-label">Gmail</span><a href="jimenearenier1@gmail.com">jimenearenier1@Gmail.com</a></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div><span class="c-label">Location</span><span>Philippines</span></div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/renierjimenea?igsh=MXA3eW5iam9iMnIyMQ==" class="social-btn" aria-label="Instagram">IG</a>
+          <a href="https://www.tiktok.com/@rengalwayscry?_r=1&_t=ZS-961jApFJdhK" class="social-btn" aria-label="Tiktok">TT</a>
+          <a href="https://www.facebook.com/rnrjmna" class="social-btn" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="nameInput" placeholder=" " required/>
+          <label for="nameInput">Your Name</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" id="emailInput" placeholder=" " required/>
+          <label for="emailInput">Your Email</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subjectInput" placeholder=" "/>
+          <label for="subjectInput">Subject</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-group">
+          <textarea id="msgInput" rows="4" placeholder=" " required></textarea>
+          <label for="msgInput">Your Message</label>
+          <span class="form-line"></span>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Message</button>
+        <p class="form-success" id="formSuccess">Message sent successfully!</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">RENG ONLINE SHOP<span class="dot">.</span></div>
+      <p class="footer-text">Build by Renier &mdash; &copy; 2026 Reng Online Shop . All rights reserved.</p>
+      <a href="#home" class="back-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="18 15 12 9 6 15"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="reng.js"></script>
+</body>
+</html>
